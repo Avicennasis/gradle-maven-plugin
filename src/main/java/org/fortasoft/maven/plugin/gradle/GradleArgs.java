@@ -48,7 +48,7 @@ public enum GradleArgs {
 			result = args.contains(shortValue);
 
 			if (!result && longValue != null) {
-				result = args.contains(shortValue);
+				result = args.contains(longValue);
 			}
 		}
 
